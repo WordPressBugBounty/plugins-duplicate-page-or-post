@@ -609,11 +609,11 @@ class wpda_duplicate_post_admin_panel{
                 'title' => 'Social Like Box',
                 'description' => 'Facebook like box plugin will help you to display Facebook like box on your website, just add Facebook Like box widget to sidebar or insert it into posts/pages and use it.',
             ),
-            'poll' => array(
-                'image_url' => wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/poll.png',
-                'site_url' => 'http://wpdevart.com/wordpress-polls-plugin',
-                'title' => 'WordPress Polls system',
-                'description' => 'WordPress Polls system is an handy tool for creating polls and survey forms for your visitors. You can use our polls on widgets, posts and pages.',
+            'woo_wishlist' => array(
+                'image_url' => wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/wishlist-for-woocommerce.png',
+                'site_url' => 'https://wpdevart.com/woocommerce-wishlist-quick-view-plugin/',
+                'title' => 'WooCommerce Wishlist & Quick View',
+                'description' => 'This plugin is a great tool for any store. Its functionality allows site visitors to preview products in a quick view pop-up window and add them to their wishlist.',
             ),
             'poll' => array(
                 'image_url' => wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/vertical-menu.png',
