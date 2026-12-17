@@ -1,3 +1,5 @@
+/* Settings page of Duplicate Page or Post. */
+
 #save_all_parametrs {
 	margin-right: 20px;
 }
@@ -8,6 +10,7 @@
 	float: right;
 }
 
+/* Panels (same look as 1.6.7). */
 .main_parametrs_group_div {
 	float: left;
 	background-color: #fafafa;
@@ -22,7 +25,7 @@
 	margin-bottom: 20px;
 	padding: 0;
 	line-height: 1;
-	max-width: 600px;
+	max-width: 760px;
 }
 
 .main_parametrs_group_div:hover {
@@ -32,6 +35,11 @@
 .head_panel_div {
 	cursor: pointer;
 	border-bottom: 1px solid #e5e5e5;
+}
+
+.wpda_duplicate_settings_wrap .head_panel_div,
+.wpda_duplicate_pro_preview_wrap .head_panel_div {
+	cursor: default;
 }
 
 .main_parametrs_group_div.closed_params .head_panel_div {
@@ -85,6 +93,8 @@
 
 .section_parametrs_table {
 	border: 0px !important;
+	-webkit-box-shadow: none;
+	box-shadow: none;
 }
 
 .section_parametrs_table td {
@@ -97,10 +107,232 @@
 
 .section_parametrs_table>tbody>tr td {
 	vertical-align: middle !important;
+	line-height: 1.5;
 }
 
 .section_parametrs_table>tbody>tr>td:nth-child(1) {
 	width: 320px;
+}
+
+/* Fields. */
+.section_parametrs_table select,
+.section_parametrs_table input[type="text"],
+.section_parametrs_table textarea {
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+.section_parametrs_table .description {
+	margin: 4px 0 0;
+	font-size: 12px;
+	font-style: normal;
+	line-height: 1.5;
+	color: #646970;
+}
+
+.section_parametrs_table label,
+.wpda_duplicate_label {
+	font-size: 13px;
+}
+
+.wpda_duplicate_checkbox_list {
+	margin: 0;
+	padding: 2px 0 2px 2px;
+	border: 0;
+}
+
+/*
+ * Only long lists (13+ items, e.g. many custom roles or taxonomies) become a scroll box. Short lists are never
+ * scroll boxes, so a focused checkbox or sub-pixel rounding can't show a stray scrollbar. Browsers without :has()
+ * simply show long lists in full.
+ */
+.wpda_duplicate_checkbox_list:has(label:nth-of-type(13)) {
+	max-height: 320px;
+	overflow-x: hidden;
+	overflow-y: auto;
+	padding: 5px 6px;
+}
+
+.wpda_duplicate_checkbox_list label {
+	display: block;
+	margin: 0 0 6px;
+}
+
+.wpda_duplicate_checkbox_list label:last-of-type {
+	margin-bottom: 0;
+}
+
+.wpda_duplicate_note {
+	margin: 0;
+	padding: 8px 12px;
+	background: #f0f6fc;
+	border-left: 4px solid #72aee6;
+}
+
+/* Tabs. */
+.wpda_duplicate_tabs {
+	margin-bottom: 20px;
+}
+
+.wpda_duplicate_tab {
+	display: none;
+}
+
+.wpda_duplicate_tab.wpda_duplicate_tab_active {
+	display: block;
+}
+
+.wpda_duplicate_tab:after,
+.wpda_duplicate_save_bar:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+/* Save button. */
+.wpda_duplicate_save_bar {
+	clear: both;
+	padding: 0 0 20px;
+}
+
+/*
+ * Banner at the top of the plugin's pages (same look as the other wpdevart plugins): the Premium box with the
+ * Upgrade button (only while Premium is not active) and the support link.
+ */
+.wpda_duplicate_pro_header {
+	margin: 10px 0 14px;
+}
+
+.wpda_duplicate_pro_header:after,
+.wpda_duplicate_pro_get:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.wpda_duplicate_pro_get {
+	float: left;
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 15px 20px;
+	border-radius: 10px;
+	background: #fff;
+	box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.04);
+}
+
+.wpda_duplicate_pro_get_info {
+	float: left;
+	margin-right: 30px;
+}
+
+.wpda_duplicate_pro_get_info .wpda_duplicate_pro_title {
+	margin: 0 0 5px;
+	padding: 0;
+	color: #1d2327;
+	font-size: 17px;
+	font-weight: 500;
+	line-height: 1.3;
+}
+
+.wpda_duplicate_pro_get_info .wpda_duplicate_pro_text {
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 300;
+	line-height: 1.4;
+}
+
+.wpda_duplicate_pro_upgrade,
+.wpda_duplicate_pro_support {
+	display: inline-block;
+	box-sizing: border-box;
+	border: 0;
+	border-radius: 5px;
+	color: #fff;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.4;
+	text-decoration: none;
+	opacity: 1;
+	-webkit-transition: opacity 0.3s;
+	transition: opacity 0.3s;
+	background-color: #5b6ee8;
+	background-image: linear-gradient(141deg, #7052fb, #00a0d2);
+}
+
+.wpda_duplicate_pro_upgrade {
+	float: left;
+	padding: 11px 25px 12px;
+	text-transform: uppercase;
+}
+
+.wpda_duplicate_pro_support {
+	position: relative;
+	float: right;
+	margin-top: 15px;
+	padding: 11px 20px 12px 50px;
+}
+
+.wpda_duplicate_pro_support:before {
+	content: "";
+	position: absolute;
+	top: 9px;
+	left: 15px;
+	width: 25px;
+	height: 25px;
+	background: url(../images/support-white.png) no-repeat;
+	background-size: 25px;
+}
+
+.wpda_duplicate_pro_upgrade:hover,
+.wpda_duplicate_pro_upgrade:focus,
+.wpda_duplicate_pro_support:hover,
+.wpda_duplicate_pro_support:focus {
+	color: #fff;
+	text-decoration: none;
+	opacity: 0.85;
+}
+
+.wpda_duplicate_pro_upgrade:focus,
+.wpda_duplicate_pro_support:focus {
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #7052fb;
+}
+
+/* "(pro)" badge: locked rows, panels, preview pages. */
+.wpda_duplicate_pro_badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 1px 7px;
+	border: 1px solid rgba(112, 82, 251, 0.25);
+	border-radius: 10px;
+	background: rgba(112, 82, 251, 0.08);
+	color: #7052fb;
+	font-size: 11px;
+	font-weight: 600;
+	font-style: normal;
+	line-height: 1.5;
+	letter-spacing: 0.3px;
+	vertical-align: middle;
+	white-space: nowrap;
+}
+
+/* Locked "(pro)" rows look like the other rows (default values); read-only fields keep a white background. */
+.wpda_duplicate_pro_locked input[readonly],
+.wpda_duplicate_pro_locked textarea[readonly] {
+	background-color: #fff;
+}
+
+.wpda_duplicate_pro_number {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.section_parametrs_table .wpda_duplicate_pro_number input[type="number"] {
+	width: 80px;
 }
 
 .saving_in_progress {
@@ -146,4 +378,139 @@
 	font-weight: bold;
 	padding-left: 21px;
 	display: block;
+}
+
+.wpda_duplicate_save_bar .error_massage {
+	display: inline-block;
+	padding-left: 12px;
+	font-size: 14px;
+	line-height: 1.5;
+	vertical-align: middle;
+}
+
+.wpda_duplicate_save_status {
+	display: inline-block;
+	padding-left: 12px;
+	font-size: 14px;
+	line-height: 1.5;
+	vertical-align: middle;
+}
+
+.wpda_duplicate_save_status:empty {
+	padding: 0;
+}
+
+/* Right-to-left languages: mirror the left/right rules above. */
+.rtl #save_all_parametrs {
+	margin-right: 0;
+	margin-left: 20px;
+}
+
+.rtl .save_all_paramss {
+	float: left;
+}
+
+.rtl .main_parametrs_group_div {
+	float: right;
+}
+
+.rtl .open_or_closed {
+	float: left;
+	right: auto;
+	left: 10px;
+}
+
+.rtl .wpda_duplicate_note {
+	border-left: 0;
+	border-right: 4px solid #72aee6;
+}
+
+.rtl .saving_in_progress,
+.rtl .sucsses_save,
+.rtl .error_in_saving {
+	margin-left: 0;
+	margin-right: 12px;
+}
+
+.rtl .error_massage {
+	padding-left: 0;
+	padding-right: 21px;
+}
+
+.rtl .wpda_duplicate_save_bar .error_massage,
+.rtl .wpda_duplicate_save_status {
+	padding-left: 0;
+	padding-right: 12px;
+}
+
+.rtl .wpda_duplicate_save_status:empty {
+	padding: 0;
+}
+
+.rtl .wpda_duplicate_pro_get,
+.rtl .wpda_duplicate_pro_get_info,
+.rtl .wpda_duplicate_pro_upgrade {
+	float: right;
+}
+
+.rtl .wpda_duplicate_pro_get_info {
+	margin-right: 0;
+	margin-left: 30px;
+}
+
+.rtl .wpda_duplicate_pro_support {
+	float: left;
+	padding: 11px 50px 12px 20px;
+}
+
+.rtl .wpda_duplicate_pro_support:before {
+	left: auto;
+	right: 15px;
+}
+
+.rtl .wpda_duplicate_pro_badge {
+	margin-left: 0;
+	margin-right: 6px;
+}
+
+/* Small screens: label above the field. */
+@media screen and (max-width: 782px) {
+	.main_parametrs_group_div {
+		min-width: 0;
+	}
+
+	.section_parametrs_table td,
+	.section_parametrs_table>tbody>tr>td:nth-child(1) {
+		display: block !important;
+		width: auto;
+	}
+
+	.section_parametrs_table>tbody>tr>td:nth-child(1) {
+		padding-bottom: 0;
+	}
+
+	/* Banner: the Premium box and the support link one below the other, full width. */
+	.wpda_duplicate_pro_get,
+	.rtl .wpda_duplicate_pro_get {
+		float: none;
+		width: 100%;
+	}
+
+	.wpda_duplicate_pro_get_info,
+	.rtl .wpda_duplicate_pro_get_info {
+		float: none;
+		margin: 0 0 12px;
+	}
+
+	.wpda_duplicate_pro_upgrade,
+	.rtl .wpda_duplicate_pro_upgrade {
+		float: none;
+	}
+
+	.wpda_duplicate_pro_support,
+	.rtl .wpda_duplicate_pro_support {
+		float: none;
+		display: block;
+		margin-top: 10px;
+	}
 }

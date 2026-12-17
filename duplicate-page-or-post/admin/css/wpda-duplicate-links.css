@@ -1,0 +1,48 @@
+/**
+ * Duplicate Page or Post: editor buttons and the "Copy of" line.
+ */
+
+/* Classic editor: Duplicate links at the top of the Publish box actions. */
+#wpda-duplicate-action {
+	margin-bottom: 10px;
+	line-height: 1.8;
+}
+
+#wpda-duplicate-action .wpda-duplicate-separator {
+	margin: 0 4px;
+	color: #a7aaad;
+}
+
+/* Classic editor: "Copy of" line, with an icon like the other Publish box lines. */
+#post-body .misc-pub-wpda-original:before {
+	content: "\f105";
+	display: inline-block;
+	margin-left: -1px;
+	padding-right: 3px;
+	color: #8c8f94;
+	font: normal 20px/1 dashicons;
+	vertical-align: top;
+	speak: never;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.rtl #post-body .misc-pub-wpda-original:before {
+	margin-right: -1px;
+	margin-left: 0;
+	padding-right: 0;
+	padding-left: 3px;
+}
+
+/* Block editor: post status / Summary panel. */
+.wpda-duplicate-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wpda-duplicate-original {
+	overflow-wrap: break-word;
+	word-wrap: break-word;
+	min-width: 0;
+}
